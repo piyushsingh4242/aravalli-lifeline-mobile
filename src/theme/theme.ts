@@ -1,0 +1,46 @@
+export const COLORS = {
+  navy950: '#070F1E',
+  navy900: '#0B1528',
+  navy800: '#13223D',
+  navy700: '#1E345A',
+  teal700: '#0F766E',
+  teal600: '#0D9488',
+  teal500: '#14B8A6',
+  teal100: '#CCFBF1',
+  teal50: '#F0FDFA',
+  red600: '#DC2626',
+  red500: '#EF4444',
+  red100: '#FEE2E2',
+  red50: '#FEF2F2',
+  amber600: '#D97706',
+  amber100: '#FEF3C7',
+  amber50: '#FFFBEB',
+  sky600: '#0284C7',
+  sky100: '#E0F2FE',
+  emerald600: '#059669',
+  emerald100: '#D1FAE5',
+  white: '#FFFFFF',
+  slate50: '#F8FAFC',
+  slate100: '#F1F5F9',
+  slate200: '#E2E8F0',
+  slate300: '#CBD5E1',
+  slate400: '#94A3B8',
+  slate500: '#64748B',
+  slate700: '#334155',
+  slate900: '#0F172A',
+} as const;
+
+export const SPACING = {
+  xs: 6,
+  sm: 10,
+  md: 16,
+  lg: 20,
+  xl: 28,
+} as const;
+
+export const RADII = {
+  sm: 10,
+  md: 14,
+  lg: 20,
+  pill: 999,
+} as const;

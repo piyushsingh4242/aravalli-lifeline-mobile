@@ -1,0 +1,63 @@
+{
+  "expo": {
+    "name": "Aravalli Lifeline AI",
+    "slug": "aravalli-lifeline-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1528"
+    },
+    "android": {
+      "package": "com.aravallilifeline.ai",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#0B1528"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "plugins": [
+      "llama.rn",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow Aravalli Lifeline AI to access your microphone for voice emergency reporting.",
+          "speechRecognitionPermission": "Allow Aravalli Lifeline AI to recognize spoken Hindi and English emergency reports.",
+          "androidSpeechServicePackages": [
+            "com.google.android.googlequicksearchbox"
+          ]
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Aravalli Lifeline AI to capture GPS coordinates during emergency reporting and navigation."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Aravalli Lifeline AI to capture prescription documents for local processing."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#0D9488"
+        }
+      ]
+    ]
+  }
+}
